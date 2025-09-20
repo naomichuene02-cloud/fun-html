@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<br>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title><replit></title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <h1>HTML LINKS  
+            <P>Lets go into world of <a
+            href="https://www.spotify.com/">spotify.</a></P>
+        
+
+    </body>
+
+
+    </html>
